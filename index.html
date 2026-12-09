@@ -10,6 +10,15 @@
             font-family: Arial, sans-serif;
             padding: 20px;
         }
+        .logo-link {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            transition: transform 0.2s;
+        }
+        .logo-link:hover {
+            transform: scale(1.05);
+        }
     </style>
 </head>
 <body>
@@ -21,6 +30,15 @@
 
     <h2>Descripción</h2>
     <p>Este proyecto está dedicado al aprendizaje y aplicación de herramientas informáticas dentro del <strong>Máster en Dirección Turística</strong> de la <strong>Universidad de Cádiz (UCA)</strong>.</p>
+
+    <!-- Imagen SVG enlazada a la web de la UCA -->
+    <a href="https://www.uca.es" target="_blank" class="logo-link" title="Ir a la web de la Universidad de Cádiz">
+        <svg width="180" height="75" viewBox="0 0 180 75" xmlns="http://www.w3.org/2000/svg">
+            <rect width="180" height="75" rx="8" fill="white" />
+            <text x="50%" y="46%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="30" fill="#004C97">UCA</text>
+            <text x="50%" y="76%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#333333">Universidad de Cádiz</text>
+        </svg>
+    </a>
 
 </body>
 </html>
