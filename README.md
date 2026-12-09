@@ -1,6 +1,6 @@
-# Prueba
+# PRUEBA
 Primer repositorio de github
-# VIVA EL PROFESOR MIGUEL
+# Viva el profesor Miguel
 
 **Autor:** Alexis Mooser  
 **Fecha de creación:** 9 de diciembre de 2026  
